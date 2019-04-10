@@ -1,5 +1,12 @@
 １、小谷さんのwikiに入る
-ページURL：https://github.com/Kotanin0/Practices/wiki/
-２、今いるページを修正する場合は「Edit」、ページを作成する場合は「new page」
 
+ページURL：https://github.com/Kotanin0/Practices/wiki/
+
+２、今いるページを修正する場合は「Edit」、ページを作成する場合は「New Page」
+
+３、改行したい場合は1行空白で開ける
+
+４、「Save Page」で修正の保存
+
+５、作成したページが右側でインデックスになっています。
 ...
