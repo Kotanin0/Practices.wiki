@@ -13,3 +13,6 @@
 
 Markdown記法 チートシート · GitHub
 https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
+
+GitHubでコメントへのリンクURLを簡単に取得する方法
+https://qiita.com/sekitaka_1214/items/cd129cdb1756605ba41d
