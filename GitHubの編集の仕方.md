@@ -10,3 +10,6 @@
 
 ５、作成したページが右側でインデックスになっています。
 ...
+
+Markdown記法 チートシート · GitHub
+https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa
